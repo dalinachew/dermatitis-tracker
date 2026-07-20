@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/dermatitis-tracker/sw.js', { scope: '/dermatitis-tracker/' })})}
